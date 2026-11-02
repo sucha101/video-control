@@ -1,0 +1,19 @@
+{
+  "name": "robot-scorpion",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Bọ cạp robot 274 chi tiết, toàn bộ là code three.js; video 1500 khung hình sinh từ một hàm thời gian duy nhất.",
+  "scripts": {
+    "start": "node serve.mjs",
+    "render": "node render.mjs",
+    "render:preview": "node render.mjs --preview",
+    "check": "node check.mjs"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.0"
+  }
+}

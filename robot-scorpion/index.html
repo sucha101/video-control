@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bọ cạp robot</title>
+<link rel="icon" href="data:,">
+<style>
+  :root { color-scheme: dark; }
+  html, body { margin: 0; height: 100%; background: #07090c; overflow: hidden; }
+  #wrap { position: fixed; inset: 0; display: grid; place-items: center; }
+  #out { max-width: 100vw; max-height: 100vh; aspect-ratio: 16 / 9; width: auto; height: auto; background: #0a0d12; }
+  #help { position: fixed; left: 12px; bottom: 10px; font: 12px/1.4 "JetBrains Mono", monospace; color: #8793a3; background: rgba(8,12,18,.7); padding: 6px 10px; border-radius: 6px; }
+  body.render #help { display: none; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="out" width="1920" height="1080"></canvas></div>
+<div id="help">Space: dừng/phát · ←/→: ±1 khung · Shift+←/→: ±1 s · H: ẩn/hiện HUD · 0: về đầu</div>
+<script type="importmap">
+{ "imports": { "three": "./node_modules/three/build/three.module.js", "three/addons/": "./node_modules/three/examples/jsm/" } }
+</script>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
